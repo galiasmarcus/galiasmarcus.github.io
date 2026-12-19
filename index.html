@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a090a" />
+  <title>Marcus V. Galias — Software Engineer &amp; Student</title>
+  <meta name="description" content="Portfolio of Marcus V. Galias — Software Engineer &amp; Student based in Cagayan de Oro City. Available for freelance work and engineering opportunities." />
+
+  <!-- Open Graph / Social Link Preview (Messenger, Facebook, LinkedIn, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://galiasmarcus.github.io/" />
+  <meta property="og:title" content="Marcus V. Galias — Software Engineer &amp; Student" />
+  <meta property="og:description" content="Minimalist portfolio, resume, and projects of Marcus V. Galias. Based in Cagayan de Oro City. Open for freelance and engineering roles." />
+  <meta property="og:image" content="https://galiasmarcus.github.io/assets/portrait.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marcus V. Galias — Software Engineer &amp; Student" />
+  <meta name="twitter:description" content="Portfolio, resume, and contact information of Marcus V. Galias." />
+  <meta name="twitter:image" content="https://galiasmarcus.github.io/assets/portrait.png" />
+
+  <!-- Minimalist Maroon/Black SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a090a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='10' fill='none' stroke='%23801b2a' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f1f0' font-family='sans-serif' font-weight='700' font-size='26'%3EM%3C/text%3E%3Ccircle cx='48' cy='46' r='4' fill='%23a32638'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Subtle ambient top accent line -->
+  <div class="top-bar-accent" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Marcus V. Galias Home">
+        <span class="brand-mark">MVG</span><span class="brand-dot">.</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#gallery">Photos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Freelance &amp; Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Marcus V.<br />
+            <span class="accent-text">Galias</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Engineer &amp; Student based in <strong>Cagayan de Oro City</strong>.
+            I build clean, practical software—and when I'm away from the keyboard, I'm usually working with my hands or listening to music.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">View Work</a>
+            <button type="button" class="btn btn-outline" id="hero-print-resume">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Save Resume (PDF)
+            </button>
+            <a href="#contact" class="btn btn-ghost">Contact Me &rarr;</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Cagayan de Oro, 9000</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Software Eng. &amp; Freelance</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Email</span>
+              <button type="button" class="meta-copy" data-copy="galias.marcus07@gmail.com" title="Click to copy email">
+                galias.marcus07@gmail.com
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait-frame lightbox-trigger" tabindex="0" role="button" aria-label="View portrait larger" data-lightbox-src="assets/portrait.png" data-lightbox-caption="Marcus V. Galias — Portrait (@arcu_sm)">
+            <img src="assets/portrait.png" alt="Portrait of Marcus V. Galias" class="portrait-img" />
+            <figcaption class="portrait-caption">
+              <span class="mono">01 / PORTRAIT</span>
+              <span>@arcu_sm</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section border-top reveal" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index mono">01</span>
+          <h2 class="section-title">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <p class="lead">
+              I'm a software engineering student and freelance builder focused on turning ideas into reliable, minimalist, and genuinely useful tools.
+            </p>
+            <p>
+              Whether I'm writing code, troubleshooting hardware, or working on something tactile with my hands, I enjoy understanding how things fit together from the ground up. Music keeps my pace steady while I build.
+            </p>
+            <p>
+              I'm currently open to <strong>freelance projects</strong>, <strong>internships</strong>, and <strong>junior software engineering opportunities</strong>—both remote and around Cagayan de Oro City.
+            </p>
+
+            <div class="social-row">
+              <a href="https://github.com/galiasmarcus" target="_blank" rel="noopener noreferrer" class="social-chip">
+                GitHub <span class="mono">@galiasmarcus</span>
+              </a>
+              <a href="https://www.instagram.com/arcu_sm/" target="_blank" rel="noopener noreferrer" class="social-chip">
+                Instagram <span class="mono">@arcu_sm</span>
+              </a>
+              <a href="https://www.facebook.com/m4cuu" target="_blank" rel="noopener noreferrer" class="social-chip">
+                Facebook <span class="mono">/m4cuu</span>
+              </a>
+              <a href="mailto:galias.marcus07@gmail.com" class="social-chip">
+                Email <span class="mono">Gmail</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="info-card" aria-label="Personal Information">
+            <h3 class="card-heading mono">PERSONAL INFO</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Full Name</dt>
+                <dd>Marcus V. Galias</dd>
+              </div>
+              <div class="info-row">
+                <dt>Role</dt>
+                <dd>Software Engineer / Student</dd>
+              </div>
+              <div class="info-row">
+                <dt>Address</dt>
+                <dd>Bloomingdale Subd., Blk 35 Lot 11, Iponan, Cagayan de Oro City, 9000</dd>
+              </div>
+              <div class="info-row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+639463286460">0946 328 6460</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:galias.marcus07@gmail.com">galias.marcus07@gmail.com</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Interests</dt>
+                <dd>Music, Hands-on Building, Software Craft</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Skills -->
+        <div class="skills-block">
+          <h3 class="sub-heading mono">SKILLS &amp; TOOLKIT</h3>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Languages</h4>
+              <ul>
+                <li>JavaScript / TypeScript</li>
+                <li>Python</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>SQL / C / Java</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4>Development</h4>
+              <ul>
+                <li>Responsive Web Apps</li>
+                <li>REST APIs &amp; Databases</li>
+                <li>Git &amp; Version Control</li>
+                <li>Debugging &amp; Testing</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4>Hands-On &amp; Craft</h4>
+              <ul>
+                <li>Hardware Tinkering &amp; Repair</li>
+                <li>Prototyping &amp; DIY Builds</li>
+                <li>UI / Minimalist Design</li>
+                <li>Client Freelance Delivery</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Projects Section -->
+    <section class="section border-top reveal" id="work">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div class="section-header-left">
+            <span class="section-index mono">02</span>
+            <h2 class="section-title">Selected Work</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button class="filter-btn" type="button" data-filter="software" role="tab" aria-selected="false">Software</button>
+            <button class="filter-btn" type="button" data-filter="freelance" role="tab" aria-selected="false">Freelance</button>
+          </div>
+        </div>
+
+        <p class="section-note">
+          Selected software, machine learning, and freelance work. Click any project to inquire or request a walkthrough.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="software">
+            <div class="project-top">
+              <span class="mono project-year">2026 &middot; ACADEMIC / ML</span>
+              <span class="project-tag">Software</span>
+            </div>
+            <h3 class="project-title">Brain Tumor MRI Classification</h3>
+            <p class="project-desc">
+              Convolutional neural network (CNN) pipeline built in Python and Keras to classify brain MRI scans—covering preprocessing, training, and evaluation.
+            </p>
+            <ul class="tech-list mono">
+              <li>Python</li>
+              <li>Keras / CNN</li>
+              <li>Colab</li>
+            </ul>
+            <div class="project-links">
+              <button type="button" class="project-link" data-inquire="Brain Tumor MRI Classification">Ask About Code &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web freelance">
+            <div class="project-top">
+              <span class="mono project-year">2026 &middot; FREELANCE</span>
+              <span class="project-tag">Web</span>
+            </div>
+            <h3 class="project-title">Minimalist Web &amp; Client Sites</h3>
+            <p class="project-desc">
+              Fast, responsive web applications and personal sites built with clean typography, mobile-first layouts, and zero unnecessary bloat.
+            </p>
+            <ul class="tech-list mono">
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive UI</li>
+            </ul>
+            <div class="project-links">
+              <button type="button" class="project-link" data-inquire="Freelance Web Development">Request a Quote &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web software">
+            <div class="project-top">
+              <span class="mono project-year">2025 &middot; PERSONAL</span>
+              <span class="project-tag">Personal</span>
+            </div>
+            <h3 class="project-title">Custom Utilities &amp; Hands-On Builds</h3>
+            <p class="project-desc">
+              Small everyday software utilities and hardware-tinkering projects that bridge practical problem-solving with minimalist design.
+            </p>
+            <ul class="tech-list mono">
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>Prototyping</li>
+            </ul>
+            <div class="project-links">
+              <button type="button" class="project-link" data-inquire="Custom Utilities & Builds">Learn More &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume / Experience & Education Section -->
+    <section class="section border-top reveal" id="resume">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div class="section-header-left">
+            <span class="section-index mono">03</span>
+            <h2 class="section-title">Resume</h2>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-sm" id="print-resume-btn">
+            Print / Save as PDF
+          </button>
+        </div>
+
+        <div class="resume-grid">
+          <div class="resume-col">
+            <h3 class="sub-heading mono">EXPERIENCE</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-meta mono">PRESENT</div>
+                <h4 class="timeline-role">Freelance Software Developer</h4>
+                <div class="timeline-org">Self-Employed &middot; Cagayan de Oro City</div>
+                <p class="timeline-desc">
+                  Building websites, small tools, and technical solutions for clients. Handling end-to-end delivery from scoping and layout to deployment and maintenance.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta mono">ONGOING</div>
+                <h4 class="timeline-role">Hands-On Builder &amp; Technical Troubleshooter</h4>
+                <div class="timeline-org">Personal &amp; Community Projects</div>
+                <p class="timeline-desc">
+                  Practical troubleshooting, hardware setup, and hands-on prototyping—bridging physical builds with software problem-solving.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-col">
+            <h3 class="sub-heading mono">EDUCATION</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-meta mono">CURRENT</div>
+                <h4 class="timeline-role">Software Engineering / Computer Studies</h4>
+                <div class="timeline-org">USTP &middot; Cagayan de Oro City</div>
+                <p class="timeline-desc">
+                  Focusing on software engineering fundamentals, algorithms, database systems, and full-stack web development.
+                </p>
+              </div>
+            </div>
+
+            <div class="resume-note-box">
+              <p class="mono">TIP FOR JOB HUNTING</p>
+              <p>
+                Click <strong>Print / Save as PDF</strong> above to export a clean, single-page black-and-maroon resume directly from this website—no separate Word doc needed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="section border-top reveal" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index mono">04</span>
+          <h2 class="section-title">Frames</h2>
+        </div>
+        <p class="section-note">
+          A few personal snapshots from <code>@arcu_sm</code>. Tap or click any frame to view full size.
+        </p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-tall lightbox-trigger" tabindex="0" role="button" aria-label="View monochrome portrait larger" data-lightbox-src="assets/photo-1.png" data-lightbox-caption="01 — Monochrome / Profile">
+            <img src="assets/photo-1.png" alt="Monochrome side-profile portrait of Marcus V. Galias" loading="lazy" />
+            <figcaption>
+              <span class="mono">01</span>
+              <span>Monochrome / Profile</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item lightbox-trigger" tabindex="0" role="button" aria-label="View everyday photo larger" data-lightbox-src="assets/photo-2.png" data-lightbox-caption="02 — Everyday / Daylight">
+            <img src="assets/photo-2.png" alt="Candid daylight mirror photo of Marcus V. Galias" loading="lazy" />
+            <figcaption>
+              <span class="mono">02</span>
+              <span>Everyday / Daylight</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item lightbox-trigger" tabindex="0" role="button" aria-label="View personal moment photo larger" data-lightbox-src="assets/photo-3.png" data-lightbox-caption="03 — Quiet Hours">
+            <img src="assets/photo-3.png" alt="Marcus V. Galias holding a sleeping kitten" loading="lazy" />
+            <figcaption>
+              <span class="mono">03</span>
+              <span>Quiet Hours</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section border-top reveal" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index mono">05</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="lead">
+              Have a freelance project, a role to discuss, or just want to connect? Reach out directly.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <span class="mono contact-label">EMAIL</span>
+                <div class="contact-value-group">
+                  <a href="mailto:galias.marcus07@gmail.com" class="contact-link">galias.marcus07@gmail.com</a>
+                  <button type="button" class="copy-pill mono" data-copy="galias.marcus07@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="mono contact-label">PHONE</span>
+                <div class="contact-value-group">
+                  <a href="tel:+639463286460" class="contact-link">0946 328 6460</a>
+                  <button type="button" class="copy-pill mono" data-copy="0946 328 6460">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="mono contact-label">ADDRESS</span>
+                <span class="contact-text">
+                  Bloomingdale Subdivision, Block 35 Lot 11,<br />
+                  Iponan, Cagayan de Oro City, 9000
+                </span>
+              </div>
+
+              <div class="contact-row">
+                <span class="mono contact-label">SOCIALS</span>
+                <div class="contact-socials">
+                  <a href="https://github.com/galiasmarcus" target="_blank" rel="noopener noreferrer">GitHub (@galiasmarcus) &nearr;</a>
+                  <a href="https://www.instagram.com/arcu_sm/" target="_blank" rel="noopener noreferrer">Instagram (@arcu_sm) &nearr;</a>
+                  <a href="https://www.facebook.com/m4cuu" target="_blank" rel="noopener noreferrer">Facebook (/m4cuu) &nearr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name" class="mono">NAME</label>
+              <input type="text" id="sender-name" name="name" placeholder="Your name" autocomplete="name" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email" class="mono">EMAIL</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-subject" class="mono">SUBJECT</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Freelance inquiry / Job opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message" class="mono">MESSAGE</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about what you're working on..." required></textarea>
+            </div>
+            <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">Send via Email App</button>
+              <button type="button" class="btn btn-outline btn-full" id="copy-message-btn">Copy Message &amp; Email</button>
+            </div>
+            <p class="form-hint">Works on any device: opens your email app, or lets you copy the message for webmail.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer border-top">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark">MVG</span><span class="brand-dot">.</span>
+        <span class="footer-copy">&copy; <span id="year"></span> Marcus V. Galias</span>
+      </div>
+      <div class="footer-links mono">
+        <a href="https://github.com/galiasmarcus" target="_blank" rel="noopener noreferrer">GH</a>
+        <a href="https://www.instagram.com/arcu_sm/" target="_blank" rel="noopener noreferrer">IG</a>
+        <a href="https://www.facebook.com/m4cuu" target="_blank" rel="noopener noreferrer">FB</a>
+        <a href="mailto:galias.marcus07@gmail.com">MAIL</a>
+        <a href="#top">TOP &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    &uarr;
+  </button>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">&times;</button>
+      <img src="" alt="" id="lightbox-img" />
+      <p class="lightbox-caption mono" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
